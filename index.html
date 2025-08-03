@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Coffee Website</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav class="navbar section-content">
+        <a href="#" class="nav-logo">
+          <h2 class="logo-text">☕ Coffee</h2>
+        </a>
+
+        <!-- Hamburger Menu Button -->
+        <button id="menu-toggle-button" class="fas fa-bars"></button>
+
+        <ul class="nav-menu">
+          <!-- Close Menu Button -->
+          <li>
+            <button id="menu-close-button" class="fas fa-times"></button>
+          </li>
+          <li class="nav-item"><a href="#" class="nav_link">Home</a></li>
+          <li class="nav-item"><a href="#About" class="nav_link">About</a></li>
+          <li class="nav-item"><a href="#Menu" class="nav_link">Menu</a></li>
+          <li class="nav-item">
+            <a href="#Testimonials" class="nav_link">Testimonials</a>
+          </li>
+          <li class="nav-item"><a href="#Gallery" class="nav_link">Gallery</a></li>
+          <li class="nav-item"><a href="#Contact" class="nav_link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+      <section class="hero-section">
+        <div class="section-content">
+          <div class="hero-details">
+            <h1 class="title">Best Coffee</h1>
+            <h3 class="subtitle">
+              Make your day great with our special coffee!
+            </h3>
+            <p class="description">
+              Welcome to our coffee paradise, where every bean tells a story and
+              every cup sparks joy.
+            </p>
+            <div class="button-wrapper">
+              <a href="#" class="button order-now">Order Now</a>
+              <a href="#" class="button contact-us">Contact Us</a>
+            </div>
+          </div>
+          <div class="hero-image-wrapper">
+            <img
+              src="images/coffee-hero-section.png"
+              alt="coffee"
+              class="hero-image"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- About section -->
+      <section class="about-section" id="About">
+        <div class="section-content">
+          <div class="about-image-wrapper">
+            <img src="images/resturent.jpeg" alt="About" class="about-image" />
+          </div>
+          <div class="about-details">
+            <h2 class="section-title">About Us</h2>
+            <p class="text">
+              Welcome to My Coffee Hub, your perfect destination for exploring
+              rich and flavorful coffee experiences. From handcrafted brews to
+              cozy café vibes, our website brings the warmth of a coffeehouse
+              straight to your screen. Discover our unique blends, learn brewing
+              tips, and fall in love with the art of coffee—one cup at a time.
+            </p>
+            <div class="social-link-list">
+              <a href="#" class="socia-link"
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+              <a href="#" class="socia-link"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="socia-link"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu section -->
+      <section class="menu-section" id="Menu">
+        <h2 class="section-title">Our Menu</h2>
+        <div class="section-content">
+          <ul class="menu-list">
+            <li class="menu-item">
+              <img
+                src="images/hot-beverages.png"
+                alt="hot beverages"
+                class="menu-image"
+              />
+              <h3 class="name">Hot Beverages</h3>
+              <p class="text">
+                Wide range of steaming hot coffee to make you fresh and light.
+              </p>
+            </li>
+            <li class="menu-item">
+              <img
+                src="images/cold-beverages.png"
+                alt="cold beverages"
+                class="menu-image"
+              />
+              <h3 class="name">Cold Beverages</h3>
+              <p class="text">
+                Creamy and frothy cold coffee to make you cool.
+              </p>
+            </li>
+            <li class="menu-item">
+              <img
+                src="images/refreshment.png"
+                alt="refreshment beverages"
+                class="menu-image"
+              />
+              <h3 class="name">Refreshment Beverages</h3>
+              <p class="text">
+                Fruit and icy refreshment drink to make feel refresh.
+              </p>
+            </li>
+            <li class="menu-item">
+              <img
+                src="images/special-combo.png"
+                alt="special-combos"
+                class="menu-image"
+              />
+              <h3 class="name">Special Combos</h3>
+              <p class="text">
+                Your favorite eating and drinking combinations.
+              </p>
+            </li>
+            <li class="menu-item">
+              <img
+                src="images/desserts.png"
+                alt="desserts"
+                class="menu-image"
+              />
+              <h3 class="name">Desserts</h3>
+              <p class="text">
+                Satiate your palate and take you on a culinary treat.
+              </p>
+            </li>
+            <li class="menu-item">
+              <img
+                src="images/burger-frenchfries.png"
+                alt="burger-frenchfries"
+                class="menu-image"
+              />
+              <h3 class="name">Burger & French Fries</h3>
+              <p class="text">Quick bites to satisfy your small size hunger.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Testimonials section -->
+      <section class="testimonials-section" id="Testimonials">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="slider-content">
+          <div class="slider-container swiper">
+            <div class="slider-wrapper">
+              <ul class="testimonials-list swiper-wrapper">
+                <li class="testimonial swiper-slide">
+                  <img
+                    src="images/user-1.jpg"
+                    alt="user-1"
+                    class="user-image"
+                  />
+                  <h3 class="name">Sarah Johnson</h3>
+                  <i class="feedback"
+                    >"Loved the French roast. Perfectly balanced and rich. Will
+                    order again!"</i
+                  >
+                </li>
+
+                <li class="testimonial swiper-slide">
+                  <img
+                    src="images/user-2.jpg"
+                    alt="user-2"
+                    class="user-image"
+                  />
+                  <h3 class="name">James Wilson</h3>
+                  <i class="feedback"
+                    >"Great espresso blend! Smooth and bold flavor. Fast
+                    shipping!"</i
+                  >
+                </li>
+
+                <li class="testimonial swiper-slide">
+                  <img
+                    src="images/user-3.jpg"
+                    alt="user-3"
+                    class="user-image"
+                  />
+                  <h3 class="name">Rohan</h3>
+                  <i class="feedback"
+                    >"Fantastic mocha flavor. Fresh and aromatic. Quick
+                    shipping!"</i
+                  >
+                </li>
+
+                <li class="testimonial swiper-slide">
+                  <img
+                    src="images/user-4.jpg"
+                    alt="user-4"
+                    class="user-image"
+                  />
+                  <h3 class="name">Emily Harris</h3>
+                  <i class="feedback"
+                    >"Excellent quality! Fresh beans and quick delivery. Highly
+                    recommend."</i
+                  >
+                </li>
+
+                <li class="testimonial swiper-slide">
+                  <img
+                    src="images/user-5.jpg"
+                    alt="user-5"
+                    class="user-image"
+                  />
+                  <h3 class="name">Anthony Thompson</h3>
+                  <i class="feedback"
+                    >"Best decaf I've tried! Smooth and flavorful. Arrived
+                    promptly."</i
+                  >
+                </li>
+              </ul>
+              <div class="swiper-slide-button swiper-pagination"></div>
+              <div class="swiper-slide-button swiper-button-prev"></div>
+              <div class="swiper-slide-button swiper-button-next"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--Gallery section-->
+      <section class="gallery-section" id="Gallery">
+        <h2 class="section-title">Gallery</h2>
+        <div class="section-content">
+          <ul class="gallery-list">
+            <li class="gallery-item">
+              <img
+                src="images/gallery-1.jpg"
+                alt="gallery"
+                class="gallery-image"
+              />
+            </li>
+            <li class="gallery-item">
+              <img
+                src="images/gallery-2.jpg"
+                alt="gallery"
+                class="gallery-image"
+              />
+            </li>
+            <li class="gallery-item">
+              <img
+                src="images/gallery-3.jpg"
+                alt="gallery"
+                class="gallery-image"
+              />
+            </li>
+            <li class="gallery-item">
+              <img
+                src="images/gallery-4.jpg"
+                alt="gallery"
+                class="gallery-image"
+              />
+            </li>
+            <li class="gallery-item">
+              <img
+                src="images/gallery-5.jpg"
+                alt="gallery"
+                class="gallery-image"
+              />
+            </li>
+            <li class="gallery-item">
+              <img
+                src="images/gallery-6.jpg"
+                alt="gallery"
+                class="gallery-image"
+              />
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section class="contact-section" id="Contact">
+        <h2 class="section-title">Contact US</h2>
+        <div class="section-content">
+          <ul class="contact-info-list">
+            <li class="contact-info">
+              <i class="fa-solid fa-loction-crosshairs"></i>
+              <p>🏠 237/A Sonpur, Saran, Bihar</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-solid fa-loction-crosshairs"></i>
+              <p>📩 incredible.rohitraj123@gmail.com</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-solid fa-loction-crosshairs"></i>
+              <p>📞 9122632900</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-solid fa-loction-crosshairs"></i>
+              <p>📅 Monday - Friday: 9:00 AM - 9:00 PM</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-solid fa-loction-crosshairs"></i>
+              <p>🗓️ Saturday: 10:00 AM - 5:00 PM</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-solid fa-loction-crosshairs"></i>
+              <p>🔐 Sunday: Closed</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-solid fa-loction-crosshairs"></i>
+              <p>
+                🛜 <a href="https://github.com/byte-49">www.rohitadmin.com</a>
+              </p>
+            </li>
+          </ul>
+
+          <form action="#" class="contact-form">
+            <input
+              type="text"
+              placeholder="your name"
+              class="form-input"
+              required
+            />
+            <input
+              type="email"
+              placeholder="your email"
+              class="form-input"
+              required
+            />
+            <textarea
+              placeholder="Your message"
+              class="form-input"
+              required
+            ></textarea>
+            <button class="submit-button">Submit</button>
+          </form>
+        </div>
+      </section>
+      <!-- Footer section -->
+      <section class="footer-section">
+        <div class="section-content">
+          <p class="copyright-text">© 2025 Coffee Shop</p>
+
+          <div class="social-link-list">
+            <a href="#" class="socia-link"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+            <a href="#" class="socia-link"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" class="socia-link"
+              ><i class="fa-brands fa-twitter"></i
+            ></a>
+          </div>
+
+          <p class="policy-text">
+            <a href="#" class="policy-link">Privacy Policy</a>
+            <span class="separator">.</span>
+              <a href="#" class="policy-link">Refund Policy</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Linking Swiper Script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Linking custom Script -->
+    <script src="script.js"></script>
+  </body>
+</html>
